@@ -2,7 +2,7 @@
 
 住户可以去清溪摘菜，回小屋煮一锅鲜鱼豆腐汤；也可以带上鱼竿去后海，留一尾鱼放进水族馆。如果家里养了猫狗，去摸摸它、给它喂点吃的，看它蹭手、摇尾巴或趴下打盹。玩家可以亲自操作，AI 住户也能通过作者的游戏桥做这些事。
 
-**适用：** Windows 64 位《小屋世界》V1.2.0。合集版本 `v1.2.0-fit.5`，非官方扩展。
+**适用：** Windows 64 位《小屋世界》V1.2.0。合集版本 `v1.2.0-fit.6`，非官方扩展。
 
 **原作：** [Cabin World by VADS](https://github.com/BabyBus2022/cabin-world) · [作者 V1.2.0 下载](https://github.com/BabyBus2022/cabin-world/releases/tag/V1.2.0)
 
@@ -14,20 +14,20 @@
 
 ## 选一个包下载
 
-[GitHub Release](https://github.com/Hci10/cabin-world-dlc/releases/tag/v1.2.0-fit.5) 提供两个 Windows ZIP。两者的宠物功能相同；同一个游戏目录选一种。
+[fit.6 Release](https://github.com/Hci10/cabin-world-dlc/releases/tag/v1.2.0-fit.6) 的发布附件有两种 Windows ZIP。两者的宠物功能相同；同一个游戏目录选一种。若新附件尚未上线，可从[旧版 fit.5](https://github.com/Hci10/cabin-world-dlc/releases/tag/v1.2.0-fit.5)下载旧包。
 
-| ZIP | 适合谁 |
-| --- | --- |
-| `CabinWorldFit-v1.2.0-fit.5.zip` | 想玩食物与种植、钓鱼冒险、宠物陪伴中的任意组合。含商店交易弹窗、岸叔卖鱼入口和钓鱼绿条更新；三组任选安装，可分别加装或卸载。 |
-| `CabinWorldFit-v1.2.0-fit.5-pets.zip` | 只想在原版 1.2 养猫狗。独立安装，保留宠物状态、互动、模型设置、跟随和讨食事件。 |
+| ZIP | 适合谁 | 大小 |
+| --- | --- | ---: |
+| `CabinWorldFit-v1.2.0-fit.6.zip` | 想玩食物与种植、钓鱼冒险、宠物陪伴中的任意组合。含商店交易弹窗、岸叔卖鱼入口和钓鱼绿条更新；三组任选安装，可分别加装或卸载。 | 89,372,527 字节 |
+| `CabinWorldFit-v1.2.0-fit.6-pets.zip` | 只想在原版 1.2 养猫狗。独立安装，保留宠物状态、互动、模型设置、跟随和讨食事件，含同版五工具 Agent 与接管协议。 | 363,574 字节 |
 
-[下载合集 ZIP](https://github.com/Hci10/cabin-world-dlc/releases/download/v1.2.0-fit.5/CabinWorldFit-v1.2.0-fit.5.zip) · [下载独立宠物 ZIP](https://github.com/Hci10/cabin-world-dlc/releases/download/v1.2.0-fit.5/CabinWorldFit-v1.2.0-fit.5-pets.zip) · [下载校验文件](https://github.com/Hci10/cabin-world-dlc/releases/download/v1.2.0-fit.5/SHA256SUMS.txt)
+[下载合集 ZIP](https://github.com/Hci10/cabin-world-dlc/releases/download/v1.2.0-fit.6/CabinWorldFit-v1.2.0-fit.6.zip) · [下载独立宠物 ZIP](https://github.com/Hci10/cabin-world-dlc/releases/download/v1.2.0-fit.6/CabinWorldFit-v1.2.0-fit.6-pets.zip) · [下载校验文件](https://github.com/Hci10/cabin-world-dlc/releases/download/v1.2.0-fit.6/SHA256SUMS.txt)
 
 **SHA-256**
 
 ```text
-d59a8f08f6a4db3f37d0c2f10497b3139ada1dfe65847467e060a3d7d767a1a4  CabinWorldFit-v1.2.0-fit.5.zip
-7447b6f275205e33e39f3c67f8dff46bba85fa2710a7178b9939a5885f624479  CabinWorldFit-v1.2.0-fit.5-pets.zip
+b504bf945598da6c1b3c417803b94e1eead8638aa4257bf03bc9b9d9be290b91  CabinWorldFit-v1.2.0-fit.6.zip
+91d9abc6fb3083db44eba46f0cf8ff0b983144075b9615407e80bfe17e45698e  CabinWorldFit-v1.2.0-fit.6-pets.zip
 ```
 
 [安装、启停与回退](QUICKSTART.md) · [AI 接入说明](README-AI.md) · [更新日志](CHANGELOG.md)
@@ -52,8 +52,8 @@ d59a8f08f6a4db3f37d0c2f10497b3139ada1dfe65847467e060a3d7d767a1a4  CabinWorldFit-
 | 12 | 双组鱼获加工 | 食物与钓鱼两组一起开时，合格的渔获可在餐厅或全能制造机分切。蓝鳍金枪鱼可变成金枪鱼排，再拿去做菜。 |
 | 13 | 猫狗心情与体力 | 饱腹、体力和亲密度共同影响心情。陪玩耗力，休息和喂食能回体力；摸摸、交流能增长心情与亲密度。 |
 | 14 | 玩家和住户共同照顾宠物 | 在宠物身旁摸摸、交流、喂食、陪玩、休息，也可遛狗。Bridge 回执带客观动作、拟声和状态。 |
-| 15 | 独立宠物设置 | 规则模式默认可用。可选本机轻量模型或自选兼容在线模型助手挑动作。宠物始终只用拟声和动物动作回应。 |
-| 16 | 外接宠物状态与事件 | 标准 Bridge 常规查看即可发现宠物；可按游标读取刚饿、持续讨食、喂饱三类事件。接管与写入仍须单独授权。 |
+| 15 | 宠物模型设置与内置 Agent | 规则模式默认可用；可测试本机或在线模型是否会用工具。猫狗按各自的默认倾向观察、走动、做动作、记住已完成的经历和等待。始终只发动物拟声。 |
+| 16 | 宠物发现、提醒与外部接管 | Bridge/MCP 可看宠物是否真的在靠近和最近做了什么。饿了提醒有去重，收尾不再唤醒住户；外部应用经逐宠配对可接管并交还。 |
 | 17 | 按组启停 | 食物、钓鱼、宠物三个组可分别停用，保留自己的游戏进度。安装和回退说明见下文。 |
 | 18 | 商店、餐厅和卖鱼 | 交易弹窗统一显示商品图、名称和价格，原有右侧浏览栏保留。后海岸叔摊有独立卖鱼入口，售卖列表带鱼图。 |
 | 19 | 角色旁绿条、连续坐钓 | 空格绿条贴近鱼竿，靠近屏幕边缘会向内移。收竿后留在钓椅，可继续甩竿，主动退出再离座。 |
@@ -86,11 +86,13 @@ AI 住户走角力路线：领蓝竿练手，升级为紫／金／红竿，配�
 
 ## 宠物陪伴｜它不会说人话
 
-宠物紧张、饿了、困了或开心时会有不同反应：猫会蹭手、踩奶、抱紧尾巴；狗会嗅手、歪耳、叼玩具。走动按实际步距交替换脚，打盹时主人走远会自动起身追上；饿了会在主人脚边主动用动作和叫声讨食，喂饱即停。气泡和工具返回中的文字是游戏在记录「它做了什么」，其中只有猫狗叫声是拟声。可选模型只能挑一个游戏允许的动作编号；它猜错、超时或关闭时，游戏保留已给出的规则反应。
+宠物紧张、饿了、困了或开心时会有不同反应：猫会蹭手、踩奶、抱紧尾巴；狗会嗅手、歪耳、叼玩具。走动按实际步距交替换脚，打盹时主人走远会自动起身追上；饿了会在主人脚边主动用动作和叫声讨食，喂饱即停。气泡和工具返回中的文字是游戏在记录「它做了什么」，其中只有猫狗叫声是拟声。行为由游戏确认后才算完成。
 
 ![猫狗领养与摸摸互动提示](docs/images/pet-interaction.png)
 
-打开游戏设置的「宠物」页选规则、本机或在线模式。本机预置 Qwen2.5-0.5B-Instruct Q4_K_M，模型文件与运行时请自行准备；支持接现有本机端点，也可让游戏管理 `llama-server`。可自选兼容在线服务，启用前请确认免费额度和权限。在线 Key 存在本机受保护的配置中；合集不含 Key、模型权重或第三方运行时。规则模式无需额外配置；一般养宠物也无需启用外接同步。
+打开游戏设置的「宠物」页，可选基础规则、内置宠物 Agent 或外部接管。**基础规则**默认开启，无需模型。**内置 Agent**可接本机或在线的兼容模型；连接测试会验证模型能否调用工具并读回执。它能调用五种受控工具：观察、移动、做动作、记录有回执的经历、等待。猫狗有不同的默认行为倾向；失败、超时或额度用完会退回规则。**外部接管**逐只配对，用宠物专用凭据同步；同一只宠物不会同时跑两个大脑。模型对话文本不会成为宠物台词，画面与回执只展示游戏生成的动物动作和拟声。
+
+在线 Key 由 Windows 当前用户加密保存；发布包不含 Key、模型权重或第三方运行时。普通养宠物不用配置任何服务。[宠物模型说明](docs/pet-agent.md) · [外部接管与事件 v2](docs/pet-sync-v2.md)。
 
 ## 安装与公开边界
 

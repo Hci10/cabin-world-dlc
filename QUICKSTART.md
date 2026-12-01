@@ -13,7 +13,9 @@ $game = 'D:/Games/CabinWorld'
 powershell -NoProfile -ExecutionPolicy Bypass -File .\bin\install.ps1 -Game "$game" -Action Check
 ```
 
-旧版合集用户请先用新版检查，再全量升级。能识别已发布的 fit.2、fit.3、fit.4 时，会以对应旧版 Bridge 和 catalog 为基准保留不冲突的本地修改；回退会恢复升级前的旧版和原有启停状态。升级后可逐组启停；如果想物理移除或只安装部分模块，先整体回退，再用原来的安装器撤下旧版，最后按组选装。合集与独立宠物包共用宠物功能，同一目录选其中一种。
+**fit.5 合集升级：** 关闭游戏和 Bridge，使用 fit.6 的 `Check`，通过后不带 `-Group` 执行 `Install`，保留当前所装组及其启停状态。升级沿用首次安装的备份链；fit.6 的 `Rollback` 结束整条安装链，回到首次安装前的游戏，不会退回 fit.5。想保留可随时切回的 fit.5，请更新前单独备份。
+
+**更早的 fit.2–fit.4 合集：** 如新版能识别旧版，仍可在兼容检查后升级；沿用旧版兼容的记录与回退行为。想直接改为按组安装，建议先用原版安装器回退，再选组安装 fit.6。**已装独立宠物包**请先用旧包正常回退，再装本版；不要用合集覆盖独立包回执。
 
 ## 2. 选择一个、两个或全部安装
 
@@ -21,7 +23,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\bin\install.ps1 -Game "$ga
 powershell -NoProfile -ExecutionPolicy Bypass -File .\bin\install.ps1 -Game "$game" -Action Install
 ```
 
-不传 `-Group` 就安装三组。在当前 PowerShell 窗口，下面分别演示检查并安装单组、之后加装另一组。组名是 `Food`、`Fishing` 和 `Pets`；可传逗号分隔的组合，例如 `-Group Food,Fishing`。只写所选组的资源与必要共用代码。
+全新安装时，不传 `-Group` 就安装三组。在当前 PowerShell 窗口，下面分别演示检查并安装单组、之后加装另一组。组名是 `Food`、`Fishing` 和 `Pets`；可传逗号分隔的组合，例如 `-Group Food,Fishing`。只写所选组的资源与必要共用代码。
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass
@@ -50,7 +52,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\bin\install.ps1 -Game "$ga
 powershell -NoProfile -ExecutionPolicy Bypass -File .\bin\install.ps1 -Game "$game" -Action Enable -Group Pets
 ```
 
-`Enable` / `Disable` 临时切换已安装模块；`Uninstall -Group Pets` 才从游戏撤回该组补丁与文件。两种操作都保留存档。停用宠物组时用原版照顾入口，扩展设置和宠物同步停止；食物和钓鱼其他组照常。如果外接方已经接管宠物，先按[同步说明](docs/pet-sync.md#接管提交和交还)交还，再停用。鱼获分切、用鱼获下厨等跨组玩法需要食物和钓鱼都启用。
+`Enable` / `Disable` 临时切换已安装模块；`Uninstall -Group Pets` 才从游戏撤回该组补丁与文件。两种操作都保留存档。停用宠物组时用原版照顾入口，扩展设置和宠物同步停止；食物和钓鱼其他组照常。如果外接方已经接管宠物，先按[同步说明](docs/pet-sync-v2.md#外部宿主怎么接管)交还，再停用。鱼获分切、用鱼获下厨等跨组玩法需要食物和钓鱼都启用。
 
 ## 4. 完整撤回本次安装
 
@@ -65,6 +67,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\bin\install.ps1 -Game "$ga
 
 ## 只装独立宠物包
 
-从 Release 选择 `CabinWorldFit-v1.2.0-fit.5-pets.zip`，在**独立包解压目录**执行上面的 `Check`、`Install` 和 `Rollback` 命令；开关只提供 `Pets`。合集已包含宠物，不在同一游戏目录叠装。要从任一包改用另一种，先退出游戏和桥，并用原包的 `Rollback` 撤回原安装，然后用新包 `Check`。
+从 Release 选择 `CabinWorldFit-v1.2.0-fit.6-pets.zip`，在**独立包解压目录**执行上面的 `Check`、`Install` 和 `Rollback` 命令；开关只提供 `Pets`。合集已包含宠物，不在同一游戏目录叠装。要从任一包改用另一种，先退出游戏和桥，并用原包的 `Rollback` 撤回原安装，然后用新包 `Check`。
 
-安装后去清溪村宠物角领养，在宠物身边按交互键照顾它。可在游戏设置「宠物」选择规则、本机或在线模型。模型设置与密钥留在各自本机，两个包都不附带模型权重。
+安装后去清溪村宠物角领养，在宠物身边按交互键照顾它。可在游戏设置「宠物」选择规则、内置 Agent 或外部接管，具体见[宠物模型说明](docs/pet-agent.md)。模型设置与密钥留在各自本机，两个包都不附带模型权重。

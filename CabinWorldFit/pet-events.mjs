@@ -73,10 +73,15 @@ export async function petSync({data, actor, use, item, signal}) {
 export async function watchPet({data, actor, petId, after=0, intervalMs=2000, signal, onBatch}) {
   if (!Number.isSafeInteger(after) || after < 0 || typeof onBatch !== 'function') throw Error('需要有效的事件游标和回调。')
   let cursor = after
+  const delivered = new Set()
   try {
     while (!signal?.aborted) {
       const batch = await petSync({data, actor, use:'pet_sync_events', item:{v:1, petId, after:cursor}, signal})
-      if (batch.reset || batch.events?.length) await onBatch(batch)
+      const notices = batch.reset ? [] : (batch.notifications ?? []);
+      batch.notifications = notices.filter(e => e.kind === 'hunger' && e.attention === true && typeof e.eventId === 'string' && !delivered.has(e.eventId));
+      if (batch.reset || batch.events?.length || batch.notifications.length) await onBatch(batch);
+      for (const e of batch.notifications) delivered.add(e.eventId);
+      while (delivered.size > 48) delivered.delete(delivered.values().next().value);
       cursor = batch.cursor
       await pause(Math.max(1000, intervalMs), undefined, {signal})
     }
